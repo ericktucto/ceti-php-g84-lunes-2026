@@ -1,0 +1,8 @@
+services:
+  php:
+    build: . # Dockerfile
+    working_dir: /srv
+    volumes:
+      - ./:/srv
+    ports:
+      - '8080:8080'
